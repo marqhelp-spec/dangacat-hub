@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="루메나 가습기 6L 샘플 썸네일">
+  <rect width="800" height="450" fill="#e8e3d5"/>
+  <rect x="0" y="0" width="800" height="12" fill="#121310"/>
+  <text x="32" y="48" font-family="IBM Plex Mono, monospace" font-size="15" font-weight="700" fill="#121310" letter-spacing="1.5">SAMPLE THUMB · 16:9</text>
+  <text x="768" y="48" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="15" font-weight="700" fill="#121310">04</text>
+  <g fill="none" stroke="#121310" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M360 392V150a40 40 0 0 1 40-40h0a40 40 0 0 1 40 40v242z" fill="#faf7ee"/>
+    <path d="M360 250h80M360 320h80" stroke-width="4"/>
+    <path d="M400 78c-16-18 16-26 0-44M446 88c-12-14 12-20 0-34M354 88c-12-14 12-20 0-34" stroke-width="4"/>
+  </g>
+  <rect x="378" y="270" width="44" height="14" fill="#ff4a1c"/>
+  <text x="400" y="392" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="700" fill="#121310" dy="-12">6.0L</text>
+  <text x="32" y="420" font-family="IBM Plex Mono, monospace" font-size="14" font-weight="600" fill="#4c4b44">LUMENA MIST TOWER PRO · 6.0L</text>
+</svg>

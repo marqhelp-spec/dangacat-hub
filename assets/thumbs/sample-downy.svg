@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 600" width="480" height="600" role="img" aria-label="다우니 화이트티 1L 샘플 썸네일">
+  <rect width="480" height="600" fill="#e8e3d5"/>
+  <rect x="0" y="0" width="480" height="14" fill="#ff4a1c"/>
+  <text x="34" y="58" font-family="IBM Plex Mono, monospace" font-size="16" font-weight="700" fill="#121310" letter-spacing="1.5">SAMPLE THUMB · 4:5</text>
+  <text x="446" y="58" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="16" font-weight="700" fill="#121310">01</text>
+  <g fill="none" stroke="#121310" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M196 178h88v30l28 44v222a22 22 0 0 1-22 22H190a22 22 0 0 1-22-22V252l28-44z" fill="#faf7ee"/>
+    <path d="M208 148h64v30h-64z" fill="#faf7ee"/>
+    <path d="M172 306h136M172 348h136M172 390h136" stroke-width="4"/>
+  </g>
+  <rect x="196" y="240" width="88" height="34" fill="#ff4a1c"/>
+  <text x="240" y="264" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="17" font-weight="700" fill="#121310">1L</text>
+  <text x="34" y="562" font-family="IBM Plex Mono, monospace" font-size="15" font-weight="600" fill="#4c4b44">DOWNY WHITE TEA · 4×1L</text>
+</svg>

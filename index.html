@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#121310">
+  <title>단가까는고양이 — 단가 영수증 아카이브</title>
+  <meta name="description" content="100g당 얼마인지 까서 보여주는 최저가 단가 아카이브. 쿠팡 파트너스·토스쇼핑 쉐어링크·네이버 쇼핑 커넥트 제휴 링크를 포함합니다.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&family=Noto+Sans+KR:wght@400;500;700;900&family=Noto+Serif+KR:wght@900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23121310'/%3E%3Cpath d='M14 50V26l10 8h16l10-8v24z' fill='%23f3efe4'/%3E%3Ccircle cx='24' cy='38' r='2.6' fill='%23121310'/%3E%3Ccircle cx='40' cy='38' r='2.6' fill='%23121310'/%3E%3Crect x='28' y='44' width='8' height='3' fill='%23ff4a1c'/%3E%3C/svg%3E">
+</head>
+<body>
+  <div class="ticker" aria-hidden="true">
+    <span>100g당 얼마인지 까서 보여주는 단가 영수증</span>
+    <span class="ticker__dot">●</span>
+    <span>@dangacat.pick</span>
+  </div>
+
+  <header class="masthead">
+    <div class="masthead__brand">
+      <svg class="catmark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+        <path d="M12 54V22l13 11h14l13-11v32z" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linejoin="round"/>
+        <circle cx="24" cy="38" r="2.8" fill="currentColor"/>
+        <circle cx="40" cy="38" r="2.8" fill="currentColor"/>
+        <path d="M29 45h6" stroke="#ff4a1c" stroke-width="4" stroke-linecap="square"/>
+        <path d="M8 37H2M62 37h-6" stroke="currentColor" stroke-width="3" stroke-linecap="square"/>
+      </svg>
+      <h1>단가까는고양이</h1>
+    </div>
+    <p class="masthead__sub">총액 말고 <strong>단가</strong>로 까는 최저가 아카이브 <span class="dot">·</span> 직접 확인한 것만 기록</p>
+  </header>
+
+  <aside class="disclosure" role="note" aria-label="제휴 대가성 고지">
+    <span class="disclosure__tag">AD</span>
+    <p>이 페이지의 구매 링크는 <strong>쿠팡 파트너스·토스쇼핑 쉐어링크·네이버 쇼핑 커넥트</strong> 활동의 일환으로, 링크를 통한 구매가 발생하면 일정 수수료를 지급받습니다. 가격은 각 카드의 확인 시점 기준이며 실시간 가격·재고와 다를 수 있습니다.</p>
+  </aside>
+
+  <nav class="filters" aria-label="상품 필터">
+    <div class="filters__row" role="group" aria-label="카테고리 필터">
+      <span class="filters__label">분류</span>
+      <div class="tabs" id="category-tabs"></div>
+    </div>
+    <div class="filters__row" role="group" aria-label="채널 필터">
+      <span class="filters__label">채널</span>
+      <div class="tabs" id="channel-tabs"></div>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <div class="meta-bar">
+      <p class="meta-bar__count" id="result-count" aria-live="polite">불러오는 중…</p>
+      <p class="meta-bar__updated" id="updated-at"></p>
+    </div>
+    <p class="sample-note" id="sample-note" hidden>현재 카드는 화면·구조 확인용 <strong>샘플</strong>입니다. 실제 제휴 링크와 상품은 <code>deals.json</code>에 등록하면 바로 반영됩니다.</p>
+    <section id="deal-list" class="deal-list" aria-label="단가 카드 목록"></section>
+    <div id="empty-state" class="empty" hidden>
+      <p class="empty__title">이 조건의 단가 기록은 아직 없어요.</p>
+      <p class="empty__sub">필터를 바꾸거나, <code>deals.json</code>에 새 항목을 추가하면 여기에 바로 뜹니다.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p class="site-footer__brand">단가까는고양이 <span>@dangacat.pick</span></p>
+    <p>개인이 직접 확인한 가격만 모아 둔 큐레이션 아카이브입니다. 표시 가격·재고는 확인 시점 기준이며 수시로 변합니다.</p>
+    <p>토스쇼핑 상품 이미지는 원본 그대로 표시하며 크롭·합성·편집·덧씌우기를 하지 않습니다. 셀러 요청 시 즉시 내립니다.</p>
+    <p class="site-footer__links"><a href="https://www.threads.com/@dangacat.pick" target="_blank" rel="noopener">Threads @dangacat.pick</a> <span>·</span> <a href="https://www.instagram.com/dangacat.pick/" target="_blank" rel="noopener">Instagram @dangacat.pick</a></p>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-12-28T20:40:00+09:00",
+  "updated_at": "2026-12-29T20:20:00+09:00",
   "note": "단가까는고양이 실시간 최저가 아카이브 (토스쇼핑 쉐어링크 실딜)",
   "items": [
+    {
+      "id": "deal-003",
+      "slug": "chocochip-800g-40pack",
+      "title": "청우 쫀득초코칩 800g (20g × 40봉)",
+      "category": "식품",
+      "channel": "toss_shopping",
+      "commission_tier": "flash_3",
+      "unit_label": "봉",
+      "unit_price": 248,
+      "sale_price": 9900,
+      "drop_pct": 19,
+      "thumb_url": "assets/thumbs/chocochip-toss-orig-2026-12-29.jpg",
+      "affiliate_url": "https://toss.shopping/_m/pu3qLcjq",
+      "checked_at": "2026-12-29",
+      "is_hot": true
+    },
     {
       "id": "deal-002",
       "slug": "bibigo-wanggyoja-3pack-3150g",

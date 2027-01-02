@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-12-29T20:20:00+09:00",
+  "updated_at": "2027-01-02T20:22:00+09:00",
   "note": "단가까는고양이 실시간 최저가 아카이브 (토스쇼핑 쉐어링크 실딜)",
   "items": [
+    {
+      "id": "deal-004",
+      "slug": "shinramyun-120g-20pack",
+      "title": "농심 신라면 120g × 20개 ((주)농심 공식)",
+      "category": "식품",
+      "channel": "toss_shopping",
+      "commission_tier": "base_5",
+      "unit_label": "개",
+      "unit_price": 723,
+      "sale_price": 14454,
+      "drop_pct": 9,
+      "thumb_url": "assets/thumbs/shinramyun-toss-orig-2027-01-02.jpg",
+      "affiliate_url": "https://toss.shopping/_m/7D28ura",
+      "checked_at": "2027-01-02",
+      "is_hot": true
+    },
     {
       "id": "deal-003",
       "slug": "chocochip-800g-40pack",

@@ -96,6 +96,11 @@ const REDIRECT_BASE = 'https://dangacat-hub-redirect.내서브도메인.workers.
 (오픈 리다이렉트 방지), `src`를 `^[a-z0-9_-]{1,32}$`로 정규화한 뒤 KV(`CLICKS`)에
 `click:slug:<slug>` · `click:channel:<channel>` · `click:src:<src>` · `click:day:<날짜>` 카운터를 쌓습니다.
 
+### 정적 `/go/:slug?src=` 대체 라우트 (Worker 미배포 시)
+워커를 아직 배포하지 않았을 때는 `go/<slug>/index.html`에 같은 슬러그의 정적 리다이렉트 페이지를 둡니다.
+GitHub Pages가 `/go/<slug>?src=...` → `/go/<slug>/?src=...`로 넘기면 그 페이지가 `affiliate_url`(쉐어링크)로
+즉시 이동시킵니다. 새 딜을 넣을 때 `deals.json`의 `slug`·`affiliate_url`과 똑같이 맞춰 복제하면 됩니다.
+
 ---
 
 ## 4. 토스쇼핑 쉐어링크 실적·정산 수집 (선택)

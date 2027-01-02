@@ -4,7 +4,7 @@
  * Cloudflare Worker(/go/:slug?src=)를 배포했으면 아래 REDIRECT_BASE에
  * Worker 주소를 넣어 주세요. 비워 두면 affiliate_url로 바로 이동합니다.
  */
-const REDIRECT_BASE = ''; // 예: 'https://dangacat-hub-redirect.xxxx.workers.dev'
+const REDIRECT_BASE = 'https://dangacat-hub-redirect.marq-help.workers.dev';
 const SRC = 'hub';
 
 const CATEGORIES = ['전체', '생필품', '식품', '육아/반려', '가전/생활'];

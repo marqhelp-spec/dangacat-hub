@@ -86,11 +86,16 @@
 
 ## 3. Cloudflare Worker `/go/:slug?src=` 클릭 계측
 
-[`worker/README.md`](./worker/README.md)의 3단계를 따라 배포한 뒤, 루트 `app.js` 맨 위에 주소를 넣으면 활성화됩니다.
+**배포 완료 (2027-01-02, 무료 플랜)** — Worker `dangacat-hub-redirect`
+(`https://dangacat-hub-redirect.marq-help.workers.dev`), KV `dangacat-hub-clicks`
+(`2d0e2d08ac334abcbedf9bc4aa89e573`), binding `CLICKS`, var `DEALS_URL`.
+루트 `app.js` 맨 위 `REDIRECT_BASE`가 이 주소를 가리키고 있어 허브의 구매 링크는 모두 Worker를 거칩니다.
 
 ```js
-const REDIRECT_BASE = 'https://dangacat-hub-redirect.내서브도메인.workers.dev';
+const REDIRECT_BASE = 'https://dangacat-hub-redirect.marq-help.workers.dev';
 ```
+
+Worker를 바꿔 다시 배포할 때는 [`worker/README.md`](./worker/README.md)를 참고하세요.
 
 비워 두면 `affiliate_url`로 바로 이동합니다. Worker는 `deals.json`에 등록된 `slug`만 302 리다이렉트하고
 (오픈 리다이렉트 방지), `src`를 `^[a-z0-9_-]{1,32}$`로 정규화한 뒤 KV(`CLICKS`)에

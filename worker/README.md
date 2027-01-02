@@ -3,6 +3,11 @@
 `deals.json`에 등록된 `slug`만 302 리다이렉트하고, KV에 클릭 수를 쌓는 무료 Worker입니다.
 (오픈 리다이렉트 방지 + `src` 정규화 포함)
 
+> **배포 완료 (2027-01-02)** — Worker `dangacat-hub-redirect` · `https://dangacat-hub-redirect.marq-help.workers.dev`
+> · KV `dangacat-hub-clicks` (`2d0e2d08ac334abcbedf9bc4aa89e573`) · binding `CLICKS` · var `DEALS_URL`
+> · `wrangler.toml`에 KV ID 반영됨 · `app.js`의 `REDIRECT_BASE` 연결됨.
+> 아래 3단계는 새로 배포하거나 설정을 옮길 때의 안내입니다.
+
 - 입력: `GET https://<worker-domain>/go/<slug>?src=hub`
 - 검증: `slug`는 `^[a-z0-9][a-z0-9-]{0,63}$` 이면서 `deals.json`에 존재해야 함
 - `src`: `^[a-z0-9_-]{1,32}$`만 허용, 그 외는 `unknown`
@@ -24,7 +29,7 @@
 ### 1단계 — KV namespace 만들기
 1. <https://dash.cloudflare.com> 로그인 → 왼쪽 **Storage & Databases → KV** → **Create a namespace**
 2. 이름: `dangacat-hub-clicks` → 생성 후 화면에 뜨는 **Namespace ID** 복사
-3. 이 폴더의 `wrangler.toml`에서 `REPLACE_WITH_KV_NAMESPACE_ID` 를 그 ID로 교체
+3. 이 폴더의 `wrangler.toml`에 그 **Namespace ID**를 적습니다. (현재 `2d0e2d08ac334abcbedf9bc4aa89e573`로 반영됨)
 
 ### 2단계 — Worker 배포
 터미널에서 이 `worker/` 폴더로 이동해:

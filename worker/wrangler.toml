@@ -1,6 +1,6 @@
-# 단가까는고양이 리다이렉트 워커 — Cloudflare Wrangler 설정 템플릿
-# 배포 전에 아래 REPLACE_WITH_KV_NAMESPACE_ID 를 본인 KV namespace ID로 바꾸세요.
-# (KV namespace 생성: Cloudflare 대시보드 → Storage & Databases → KV → Create)
+# 단가까는고양이 리다이렉트 워커 — Cloudflare Wrangler 설정
+# KV namespace `dangacat-hub-clicks` (2027-01-02 생성)
+# 다른 KV namespace로 옮길 때는 아래 id를 새 ID로 바꾸세요. (Cloudflare 대시보드 → Storage & Databases → KV → Create)
 
 name = "dangacat-hub-redirect"
 main = "index.js"
@@ -12,7 +12,7 @@ DEALS_URL = "https://marqhelp-spec.github.io/dangacat-hub/deals.json"
 
 [[kv_namespaces]]
 binding = "CLICKS"
-id = "REPLACE_WITH_KV_NAMESPACE_ID"
+id = "2d0e2d08ac334abcbedf9bc4aa89e573"
 
 # 선택: 커스텀 도메인 라우트를 붙일 때만 주석 해제
 # routes = [
